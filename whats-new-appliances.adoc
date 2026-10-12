@@ -49,7 +49,7 @@ Sie können das Client-Netzwerk jetzt aktivieren, ohne eine IP-Adresse anzugeben
 [[version-numbers-for-storagegrid-software-and-appliance-installer-aligned]]
 == Versionsnummern für StorageGRID -Software und Appliance Installer angepasst
 
-Bei StorgeGRID Version 12.0 entspricht die Versionsnummer des StorageGRID Appliance Installer der Version der StorageGRID -Software.  Benutzer müssen nicht mehr herausfinden, welche Versionen zusammenarbeiten. Weitere Informationen finden Sie unter link:./installconfig/verifying-and-upgrading-storagegrid-appliance-installer-version.html["Überprüfen und Aktualisieren der Installationsversion der StorageGRID Appliance"] .
+Mit StorageGRID Version 12.0 entspricht die Versionsnummer des StorageGRID Appliance Installers der Version der StorageGRID Software. Benutzer müssen nicht mehr herausfinden, welche Versionen zusammenarbeiten. Weitere Informationen unter link:./installconfig/verifying-and-upgrading-storagegrid-appliance-installer-version.html["Überprüfen und Aktualisieren der Installationsversion der StorageGRID Appliance"].
 
 
 

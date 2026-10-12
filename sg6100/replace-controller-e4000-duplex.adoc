@@ -11,7 +11,7 @@ summary:
 
 
 [role="lead"]
-Möglicherweise müssen Sie einen E4000-Controller austauschen, wenn er nicht optimal funktioniert oder ausgefallen ist.
+Es kann erforderlich sein, einen E4000 Controller zu ersetzen, wenn er nicht optimal funktioniert oder ausgefallen ist.
 
 .Bevor Sie beginnen
 * Sie verfügen über einen Ersatzcontroller mit derselben Teilenummer wie der zu ersetzenden Controller.
@@ -67,7 +67,7 @@ Bewahren Sie das Verpackungsmaterial auf, das beim Versand der fehlerhaften Steu
 [[step-2-take-the-controller-offline]]
 == Schritt 2: Den Controller offline schalten
 
-Bereiten Sie vor, den ausgefallenen Controller zu entfernen und in den Offline-Modus zu versetzen. Sie können den SANtricity System Manager verwenden, um die folgenden Schritte auszuführen.
+Zum Ausbau des defekten Controllers ist dessen Offline-Schaltung vorzubereiten. Für diese Schritte kann SANtricity System Manager verwendet werden.
 
 .Schritte
 . Vergewissern Sie sich, dass die Ersatzteilnummer des ausgefallenen Controllers mit der FRU-Teilenummer für den Ersatz-Controller identisch ist.
@@ -135,6 +135,7 @@ CAUTION: Um eine verminderte Leistung zu vermeiden, dürfen die Kabel nicht verd
 
 Möglicherweise sind Teile Ihres Ersatzcontrollers bereits vorinstalliert. Bestimmen Sie, welche Teile in den Behälter des Ersatzcontrollers übertragen werden müssen.
 
+.Schritte
 . Setzen Sie den Ersatzcontroller mit der abnehmbaren Abdeckung nach oben auf eine flache, antistatische Oberfläche.
 . Öffnen Sie die Abdeckung, indem Sie die blauen Tasten an den Seiten des Controller-Kanisters drücken, um die Abdeckung zu lösen, und drehen Sie dann die Abdeckung nach oben und von dem Controller-Kanister.
 . Stellen Sie fest, ob der Ersatzcontroller eine Batterie und/oder DIMMs enthält. Wenn dies der Fall ist, bringen Sie die Controllerabdeckung wieder an, und fahren Sie mit fort <<step8_replace_controller,Schritt 8: Controller austauschen>>. Ansonsten:

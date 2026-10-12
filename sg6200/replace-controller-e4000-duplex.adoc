@@ -67,7 +67,7 @@ Bewahren Sie das Verpackungsmaterial auf, das beim Versand der fehlerhaften Steu
 [[step-2-take-the-controller-offline]]
 == Schritt 2: Den Controller offline schalten
 
-Bereiten Sie vor, den ausgefallenen Controller zu entfernen und in den Offline-Modus zu versetzen. Sie können den SANtricity System Manager verwenden, um die folgenden Schritte auszuführen.
+Zum Ausbau des defekten Controllers ist dessen Offline-Schaltung vorzubereiten. Für diese Schritte kann SANtricity System Manager verwendet werden.
 
 .Schritte
 . Vergewissern Sie sich, dass die Ersatzteilnummer des ausgefallenen Controllers mit der FRU-Teilenummer für den Ersatz-Controller identisch ist.

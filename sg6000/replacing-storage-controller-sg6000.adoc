@@ -118,12 +118,10 @@ Die Host Interface Card (HIC) mit 4 Ports. Diese Karte muss auf den neuen Contro
 [[step-2-take-the-controller-offline]]
 == Schritt 2: Den Controller offline schalten
 
-Bereiten Sie vor, den ausgefallenen Controller zu entfernen und in den Offline-Modus zu versetzen.
+Vor dem Entfernen des defekten Controllers ist dessen Versetzung in den Offline-Status vorzubereiten. Diese Schritte erfolgen in SANtricity System Manager.
 
 .Schritte
-. Bereiten Sie das Entfernen des Controllers vor. Sie führen die folgenden Schritte mit SANtricity System Manager aus.
-+
-.. Vergewissern Sie sich, dass die Ersatzteilnummer des ausgefallenen Controllers mit der FRU-Teilenummer für den Ersatz-Controller identisch ist.
+. Vergewissern Sie sich, dass die Ersatzteilnummer des ausgefallenen Controllers mit der FRU-Teilenummer für den Ersatz-Controller identisch ist.
 +
 Wenn ein Controller einen Fehler aufweist und ausgetauscht werden muss, wird im Bereich Details des Recovery Guru die Ersatzteilnummer angezeigt. Wenn Sie diese Nummer manuell finden müssen, können Sie auf der Registerkarte *Base* des Controllers nachsehen.
 
@@ -131,19 +129,16 @@ Wenn ein Controller einen Fehler aufweist und ausgetauscht werden muss, wird im 
 
 CAUTION: *Möglicher Verlust des Datenzugriffs &#8212;* Wenn die beiden Teilenummern nicht identisch sind, versuchen Sie nicht, dieses Verfahren durchzuführen.
 
-.. Sichern Sie die Konfigurationsdatenbank.
+. Sichern Sie die Konfigurationsdatenbank.
 +
 Wenn beim Entfernen eines Controllers ein Problem auftritt, können Sie die gespeicherte Datei verwenden, um Ihre Konfiguration wiederherzustellen.
 
-.. Sammeln von Support-Daten für die Appliance
+. Sammeln von Support-Daten für die Appliance
 +
 
 NOTE: Durch das Erfassen von Support-Daten vor und nach dem Ersetzen einer Komponente wird sichergestellt, dass Sie einen vollständigen Satz von Protokollen an den technischen Support senden können, wenn der Austausch das Problem nicht behebt.
 
-.. Nehmen Sie den Controller, den Sie ersetzen möchten, in den Offline-Modus.
-
-
-. Schaltet das Controller-Shelf aus.
+. Nehmen Sie den Controller, den Sie ersetzen möchten, in den Offline-Modus.
 
 
 
