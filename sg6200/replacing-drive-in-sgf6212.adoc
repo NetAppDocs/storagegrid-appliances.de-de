@@ -11,14 +11,14 @@ summary: Das Speichersystem SGF6212 enthält 12 SSD-Laufwerke. Die Daten auf den
 
 
 [role="lead"]
-Das Speichersystem SGF6212 enthält 12 SSD-Laufwerke. Wenn ein SGF6212 als Speicherknoten fungiert, sind die Daten auf den Laufwerken durch ein RAID-Schema geschützt, das es dem Appliance ermöglicht, sich von einem Ausfall eines Einzellaufwerks zu erholen, ohne Daten von einem anderen Knoten kopieren zu müssen. Wenn ein SGF6212 als Gateway-Knoten fungiert, führt der Ausfall eines Einzellaufwerks zu einer Verringerung der Cache-Kapazität.
+Die SGF6212 Storage-Appliance enthält 12 SSD-Festplatten. Bei einer SGF6212, die als Storage Node betrieben wird, sind die Daten auf den Laufwerken durch ein RAID-Schema geschützt, das der Appliance ermöglicht, den Ausfall eines Einzellaufwerks zu verkraften, ohne Daten von einem anderen Node kopieren zu müssen. Bei einer SGF6212, die als Gateway Node betrieben wird, führt der Ausfall eines Einzellaufwerks zu einer Verringerung der Cache-Kapazität.
 
-Wenn das SGF6212 als Speicherknoten fungiert, kann der Ausfall eines zweiten Laufwerks, bevor ein erster Laufwerksausfall behoben wurde, das Kopieren von Daten von anderen Knoten erforderlich machen, um die Redundanz wiederherzustellen. Diese Wiederherstellung der Redundanz kann länger dauern oder unmöglich sein, wenn Single-Copy-ILM-Regeln verwendet werden oder wurden oder wenn die Datenredundanz durch Ausfälle auf anderen Knoten beeinträchtigt wurde. Daher muss ein Laufwerk des SGF6212 so schnell wie möglich ausgetauscht werden, um die Redundanz zu gewährleisten.
+Wenn der SGF6212 als Storage Node betrieben wird, kann der Ausfall eines zweiten Laufwerks, bevor ein erster Laufwerksausfall behoben wurde, dazu führen, dass Daten von anderen Knoten kopiert werden müssen, um die Redundanz wiederherzustellen. Diese Wiederherstellung der Redundanz kann länger dauern und ist möglicherweise nicht möglich, wenn Single-Copy-ILM-Regeln verwendet werden oder in der Vergangenheit verwendet wurden oder wenn die Datenredundanz durch Ausfälle auf anderen Knoten beeinträchtigt wurde. Daher müssen Sie ein ausgefallenes SGF6212 Laufwerk so schnell wie möglich ersetzen, um die Redundanz sicherzustellen.
 
-Wenn der SGF6212 als Gateway-Knoten fungiert, führt jeder Laufwerksausfall in einem SGF6212 zu einer weiteren Verringerung der Cache-Kapazität. Außerdem werden alle zwischengespeicherten Daten auf dem ausgefallenen Laufwerk nicht mehr zwischengespeichert. Weitere Laufwerksausfälle können zu einem Ausfall des Betriebssystems führen, daher müssen Sie ein ausgefallenes Laufwerk so schnell wie möglich ersetzen, um die Verfügbarkeit sicherzustellen.
+Wenn der SGF6212 als Gateway-Knoten fungiert, führt jeder Festplattenausfall im SGF6212 zu einer weiteren Verringerung der Cache-Kapazität. Außerdem werden auf der ausgefallenen Festplatte zwischengespeicherte Daten nicht mehr zwischengespeichert. Weitere Festplattenausfälle können zu einem Ausfall des Betriebssystems führen, daher muss eine ausgefallene Festplatte so schnell wie möglich ersetzt werden, um die Verfügbarkeit sicherzustellen.
 
 
-CAUTION: Wenn drei oder mehr Laufwerke ausfallen, kann der Node möglicherweise StorageGRID nicht mehr ausführen. Er verlässt das Grid, startet neu und führt den StorageGRID Appliance Installer aus, um die Diagnose und Behebung des Speicherproblems zu ermöglichen.
+CAUTION: Wenn drei oder mehr Laufwerke ausfallen, kann der Knoten StorageGRID möglicherweise nicht ausführen. Der Knoten verlässt das Grid, startet neu und startet den StorageGRID Appliance Installer, um die Diagnose und Behebung des Storage-Problems zu erleichtern.
 
 .Bevor Sie beginnen
 * Du hast link:locating-sg6200-in-data-center.html["Das Gerät befindet sich physisch"].
@@ -39,94 +39,6 @@ Die zwölf Laufwerke befinden sich in den folgenden Positionen im Gehäuse (Vord
 +
 image::../media/sgf6212_front_with_ssds.png[Laufwerkpositionen]
 
-+
-|===
-| Position | Laufwerk 
-
-
- a| 
-1
- a| 
-HDD00
-
-
-
- a| 
-2
- a| 
-HDD01
-
-
-
- a| 
-3
- a| 
-HDD02
-
-
-
- a| 
-4
- a| 
-HDD03
-
-
-
- a| 
-5
- a| 
-HDD04
-
-
-
- a| 
-6
- a| 
-HDD05
-
-
-
- a| 
-7
- a| 
-HDD06
-
-
-
- a| 
-8
- a| 
-HDD07
-
-
-
- a| 
-9
- a| 
-HDD08
-
-
-
- a| 
-10
- a| 
-HDD09
-
-
-
- a| 
-11
- a| 
-HDD10
-
-
-
- a| 
-12
- a| 
-HDD11
-
-|===
 +
 Sie können den Grid Manager auch verwenden, um den Status der SSD-Laufwerke zu überwachen. Wählen Sie *Knoten*. Wählen Sie dann  `*Storage Node*` > *Hardware*. Wenn ein Laufwerk ausgefallen ist, enthält das Feld „Storage RAID Mode“ eine Meldung darüber, welches Laufwerk ausgefallen ist.
 
