@@ -15,7 +15,7 @@ Um die optimale Funktion des Storage Controllers sicherzustellen, müssen Sie au
 
 Konsultieren Sie die https://imt.netapp.com/matrix/#welcome["NetApp Interoperabilitäts-Matrix-Tool (IMT)"^] Um zu bestimmen, welche Version Sie verwenden sollen.
 
-Laden Sie die neue Datei für die SANtricity OS Software von herunter https://mysupport.netapp.com/site/products/all/details/storagegrid-appliance/downloads-tab["NetApp Downloads mit StorageGRID Appliance"^].
+Die neue SANtricity OS Softwaredatei kann von https://mysupport.netapp.com/site/products/all/details/storagegrid-appliance/downloads-tab["NetApp Downloads mit StorageGRID Appliance"^]heruntergeladen werden. Vor dem Upgrade sollten die Upgrade-Informationen auf der Downloadseite geprüft werden. Einige SANtricity OS Versionen erfordern ein Zwischen-Upgrade oder einen minimalen StorageGRID Hotfix.
 
 Verwenden Sie eines der folgenden Verfahren, das auf der derzeit installierten Version von SANtricity OS basiert:
 
